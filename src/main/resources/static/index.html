@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discrete Math Movie Recommender</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Discrete Math Movie Recommendation System</h1>
+
+    <div class="card">
+      <h2>Select Movies</h2>
+      <input id="movieFilter" type="text" placeholder="Type to filter movie titles..." />
+      <select id="movieSelect" size="8"></select>
+      <div class="row">
+        <button id="addBtn">Add to Selection</button>
+      </div>
+
+      <h3>Selected</h3>
+      <ul id="selectedList" class="list"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Recommendations</h2>
+      <button id="recommendBtn">Get Recommendations</button>
+      <div id="status" class="status"></div>
+      <ul id="recList" class="list"></ul>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
+
